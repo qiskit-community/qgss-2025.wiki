@@ -11,7 +11,7 @@ You may run the labs locally using one of the following tools:
 
 ## Using an Online Environment
 
-To ensure an easy and consistent experience for all participants—especially those on Windows—we are partnering with [**qBraid**](https://www.qbraid.com/), one of the supported online environments, to provide a pre-configured, ready-to-use environment for Qiskit Global Summer School labs.
+To ensure an easy and consistent experience for all participants—especially those on Windows—we are collaborating with [**qBraid**](https://www.qbraid.com/), one of the supported online environments, to provide a pre-configured, ready-to-use environment for Qiskit Global Summer School labs. You can follow [these instructions](https://qbraidco-vscode-update.mintlify.app/lab/user-guide/qgss-2025) to register a qBraid account, choose the QGSS workspace and launch the lab.
 
 📎 Learn more and get started here:
 [IBM Quantum Online Lab Environments Guide](https://quantum.cloud.ibm.com/docs/en/guides/online-lab-environments)
