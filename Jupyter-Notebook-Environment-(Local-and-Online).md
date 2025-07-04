@@ -18,7 +18,7 @@ To ensure an easy and consistent experience for all participants—especially th
 3. Click on Next and then on the purple Launch Lab button to launch the qBraid Lab interface tailored for QGSS 2025
 4. Click [this link](http://account.qbraid.com/?gitHubUrl=https://github.com/qiskit-community/qgss-2025&api=v2) to launch QGSS notebooks on qBraid.
 
-You can find [detailed instructions](https://qbraidco-vscode-update.mintlify.app/lab/user-guide/qgss-2025) on qBraid.
+You can find [detailed instructions](https://docs.qbraid.com/lab/user-guide/qgss-2025) on qBraid.
 
 📎 Learn more and get started here:
 [IBM Quantum Online Lab Environments Guide](https://quantum.cloud.ibm.com/docs/en/guides/online-lab-environments)
