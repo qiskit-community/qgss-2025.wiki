@@ -7,7 +7,12 @@ To proceed, please register a new trial account using a different email address 
 1. Clear all cookies and site data related to IBM websites (you can also open a private window).
 2. Disable any ad blockers or similar browser extensions.
 3. Close and reopen the browser.
-4. Access the registration [link](https://quantum.cloud.ibm.com/signin?redirectTo=%2F).
+4. Access the registration link:
+
+ [https://cloud.ibm.com/registration?utm_content=IKCWW&target=https%3A%2F%2Fquantum.cloud.ibm.com&error_uri=](https://cloud.ibm.com/registration?utm_content=IKCWW&target=https%3A%2F%2Fquantum.cloud.ibm.com&error_uri=)
+
+**Important**: Please make sure the link remains exactly as shown, especially the part that includes `utm_content=IKCWW`.
+
 5. Register using a different email address than previously used and choose personal account.
 6. Confirm the email address by entering the verification code sent to your inbox.
 7. Upon successful registration, no additional information regarding subscriptions or payment methods should be required. In Account Settings, the Account Type should display as Trial.
